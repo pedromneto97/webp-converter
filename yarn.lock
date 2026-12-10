@@ -2104,13 +2104,13 @@ __metadata:
   linkType: hard
 
 "cross-spawn@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
   dependencies:
     path-key: "npm:^3.1.0"
     shebang-command: "npm:^2.0.0"
     which: "npm:^2.0.1"
-  checksum: 10c0/053ea8b2135caff68a9e81470e845613e374e7309a47731e81639de3eaeb90c3d01af0e0b44d2ab9d50b43467223b88567dfeb3262db942dc063b9976718ffc1
+  checksum: 10c0/cecdc14aceff68436dd7472d0a64dc26c7e60bdd976089380c0ec2fccb8fe6ac31a9c4832f573f28b4b6e4c8c091baae8ea93ce4254ad26934b590cad26680d1
   languageName: node
   linkType: hard
 
@@ -3028,6 +3028,48 @@ __metadata:
   languageName: node
   linkType: hard
 
+"rust-webp-converter-darwin-arm64@npm:0.1.1":
+  version: 0.1.1
+  resolution: "rust-webp-converter-darwin-arm64@npm:0.1.1"
+  conditions: os=darwin & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"rust-webp-converter-linux-arm64-gnu@npm:0.1.1":
+  version: 0.1.1
+  resolution: "rust-webp-converter-linux-arm64-gnu@npm:0.1.1"
+  conditions: os=linux & cpu=arm64 & libc=glibc
+  languageName: node
+  linkType: hard
+
+"rust-webp-converter-linux-arm64-musl@npm:0.1.1":
+  version: 0.1.1
+  resolution: "rust-webp-converter-linux-arm64-musl@npm:0.1.1"
+  conditions: os=linux & cpu=arm64 & libc=musl
+  languageName: node
+  linkType: hard
+
+"rust-webp-converter-linux-x64-gnu@npm:0.1.1":
+  version: 0.1.1
+  resolution: "rust-webp-converter-linux-x64-gnu@npm:0.1.1"
+  conditions: os=linux & cpu=x64 & libc=glibc
+  languageName: node
+  linkType: hard
+
+"rust-webp-converter-linux-x64-musl@npm:0.1.1":
+  version: 0.1.1
+  resolution: "rust-webp-converter-linux-x64-musl@npm:0.1.1"
+  conditions: os=linux & cpu=x64 & libc=musl
+  languageName: node
+  linkType: hard
+
+"rust-webp-converter-win32-x64-msvc@npm:0.1.1":
+  version: 0.1.1
+  resolution: "rust-webp-converter-win32-x64-msvc@npm:0.1.1"
+  conditions: os=win32 & cpu=x64
+  languageName: node
+  linkType: hard
+
 "rust-webp-converter@workspace:.":
   version: 0.0.0-use.local
   resolution: "rust-webp-converter@workspace:."
@@ -3041,8 +3083,27 @@ __metadata:
     npm-run-all2: "npm:^9.0.3"
     oxfmt: "npm:^0.72.0"
     oxlint: "npm:^1.83.0"
+    rust-webp-converter-darwin-arm64: "npm:0.1.1"
+    rust-webp-converter-linux-arm64-gnu: "npm:0.1.1"
+    rust-webp-converter-linux-arm64-musl: "npm:0.1.1"
+    rust-webp-converter-linux-x64-gnu: "npm:0.1.1"
+    rust-webp-converter-linux-x64-musl: "npm:0.1.1"
+    rust-webp-converter-win32-x64-msvc: "npm:0.1.1"
     tinybench: "npm:^6.2.0"
     typescript: "npm:^7.0.2"
+  dependenciesMeta:
+    rust-webp-converter-darwin-arm64:
+      optional: true
+    rust-webp-converter-linux-arm64-gnu:
+      optional: true
+    rust-webp-converter-linux-arm64-musl:
+      optional: true
+    rust-webp-converter-linux-x64-gnu:
+      optional: true
+    rust-webp-converter-linux-x64-musl:
+      optional: true
+    rust-webp-converter-win32-x64-msvc:
+      optional: true
   languageName: unknown
   linkType: soft
 
